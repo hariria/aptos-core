@@ -163,7 +163,7 @@ mod tests {
     fn update_not_required_when_installed_version_is_newer() {
         let info = UpdateRequiredInfo {
             current_version: Some("9.5.2".to_string()),
-            target_version: "9.5.1".to_string(),
+            target_version: "9.5.3".to_string(),
         };
         assert!(!info
             .update_required()
